@@ -1,4 +1,4 @@
-# VECTOR_CENTROID on MariaDB 13.2.1 RC
+# VECTOR_CENTROID on MariaDB 
 
 This experimental demonstration plugin accepts one VECTOR(3) column and returns a VECTOR(3) arithmetic mean. It ignores NULL inputs and returns NULL for empty input. It deliberately omits DISTINCT support and makes no production, cross-version ABI or window-performance claims.
 
