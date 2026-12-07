@@ -1,0 +1,29 @@
+name: Build and package GREETING plugin
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "v*"
+
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    uses: lefred/mariadb-plugin-ci/.github/workflows/build-plugin-new.yml@v1
+    with:
+      mariadb_versions: | 
+        11.4
+        11.8
+        12.3
+        13.1
+        13.2
+      #test_suites: greeting
+      almalinux_version: "10"
+      allow_partial_release: true
+      package_formats: tgz
