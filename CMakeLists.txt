@@ -10,8 +10,8 @@ project(gtid_info)
 
 set(PLUGIN_NAME "vector_centroid")
 set(PLUGIN_AUTHOR "lefred")
-set(PLUGIN_VERSION "0.1.0")
-set(PLUGIN_HEX_VERSION "0x000100")
+set(PLUGIN_VERSION "0.1.1")
+set(PLUGIN_HEX_VERSION "0x000101")
 set(PLUGIN_DESCRIPTION "MariaDB demo plugin, centroid of VECTOR(3) values")
 set(PLUGIN_LICENSE "PLUGIN_LICENSE_GPL")
 
